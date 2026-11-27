@@ -301,6 +301,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](2357-make-array-zero-by-subtracting-equal-amounts.py) | [2026-08-23 14:23](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/submissions/2117708314) |
 | 2414 | [Length of the Longest Alphabetical Continuous Substring](2414-length-of-the-longest-alphabetical-continuous-substring.py) | [2026-11-01 12:29](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/submissions/2187181826/) |
 | 2424 | [Longest Uploaded Prefix](2424-longest-uploaded-prefix.py) | [2026-11-15 13:06](https://leetcode.com/problems/longest-uploaded-prefix/submissions/2196816693/) |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](2461-maximum-sum-of-distinct-subarrays-with-length-k.py) | [2026-11-27 11:30](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/submissions/2204670042/) |
 | 2483 | [Minimum Penalty for a Shop](2483-minimum-penalty-for-a-shop.py) | [2026-11-09 14:41](https://leetcode.com/problems/minimum-penalty-for-a-shop/submissions/2192733931/) |
 | 2502 | [Design Memory Allocator](2502-design-memory-allocator.py) | [2026-11-13 11:13](https://leetcode.com/problems/design-memory-allocator/submissions/2195404513/) |
 | 2551 | [Put Marbles in Bags](2551-put-marbles-in-bags.py) | [2026-11-02 19:05](https://leetcode.com/problems/put-marbles-in-bags/submissions/2188155106/) |

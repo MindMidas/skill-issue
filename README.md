@@ -258,6 +258,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1146 | [Snapshot Array](1146-snapshot-array.py) | [2026-10-29 16:58](https://leetcode.com/problems/snapshot-array/submissions/2185068444/) |
 | 1152 | [Analyze User Website Visit Pattern](1152-analyze-user-website-visit-pattern.py) | [2026-11-07 14:37](https://leetcode.com/problems/analyze-user-website-visit-pattern/submissions/2191548215/) |
 | 1169 | [Invalid Transactions](1169-invalid-transactions.py) | [2026-11-09 12:44](https://leetcode.com/problems/invalid-transactions/submissions/2192667655/) |
+| 1239 | [Maximum Length of a Concatenated String with Unique Characters](1239-maximum-length-of-a-concatenated-string-with-unique-characters.py) | [2026-11-27 17:09](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/submissions/2204813243/) |
 | 1248 | [Count Number of Nice Subarrays](1248-count-number-of-nice-subarrays.py) | [2026-11-27 15:13](https://leetcode.com/problems/count-number-of-nice-subarrays/submissions/2204784149/) |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands.py) | [2026-11-06 12:42](https://leetcode.com/problems/number-of-closed-islands/submissions/2190866583/) |
 | 1288 | [Remove Covered Intervals](1288-remove-covered-intervals.py) | [2026-11-20 13:19](https://leetcode.com/problems/remove-covered-intervals/submissions/2200164115/) |

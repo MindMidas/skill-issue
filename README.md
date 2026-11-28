@@ -264,6 +264,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1283 | [Find the Smallest Divisor Given a Threshold](1283-find-the-smallest-divisor-given-a-threshold.py) | [2026-11-28 15:10](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/submissions/2205372667/) |
 | 1288 | [Remove Covered Intervals](1288-remove-covered-intervals.py) | [2026-11-20 13:19](https://leetcode.com/problems/remove-covered-intervals/submissions/2200164115/) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](1290-convert-binary-number-in-a-linked-list-to-integer.py) | [2026-10-24 14:26](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/submissions/2180779062) |
+| 1306 | [Jump Game III](1306-jump-game-iii.py) | [2026-11-28 15:59](https://leetcode.com/problems/jump-game-iii/submissions/2205387089/) |
 | 1348 | [Tweet Counts Per Frequency](1348-tweet-counts-per-frequency.py) | [2026-11-11 17:25](https://leetcode.com/problems/tweet-counts-per-frequency/submissions/2194201394/) |
 | 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders.py) | [2026-11-12 14:25](https://leetcode.com/problems/apply-discount-every-n-orders/submissions/2194873843/) |
 | 1381 | [Design a Stack With Increment Operation](1381-design-a-stack-with-increment-operation.py) | [2026-11-12 12:56](https://leetcode.com/problems/design-a-stack-with-increment-operation/submissions/2194820621/) |

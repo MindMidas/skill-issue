@@ -261,6 +261,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1239 | [Maximum Length of a Concatenated String with Unique Characters](1239-maximum-length-of-a-concatenated-string-with-unique-characters.py) | [2026-11-27 17:09](https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/submissions/2204813243/) |
 | 1248 | [Count Number of Nice Subarrays](1248-count-number-of-nice-subarrays.py) | [2026-11-27 15:13](https://leetcode.com/problems/count-number-of-nice-subarrays/submissions/2204784149/) |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands.py) | [2026-11-06 12:42](https://leetcode.com/problems/number-of-closed-islands/submissions/2190866583/) |
+| 1283 | [Find the Smallest Divisor Given a Threshold](1283-find-the-smallest-divisor-given-a-threshold.py) | [2026-11-28 15:10](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/submissions/2205372667/) |
 | 1288 | [Remove Covered Intervals](1288-remove-covered-intervals.py) | [2026-11-20 13:19](https://leetcode.com/problems/remove-covered-intervals/submissions/2200164115/) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](1290-convert-binary-number-in-a-linked-list-to-integer.py) | [2026-10-24 14:26](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/submissions/2180779062) |
 | 1348 | [Tweet Counts Per Frequency](1348-tweet-counts-per-frequency.py) | [2026-11-11 17:25](https://leetcode.com/problems/tweet-counts-per-frequency/submissions/2194201394/) |

@@ -182,6 +182,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 518 | [Coin Change II](0518-coin-change-ii.py) | [2026-11-22 15:50](https://leetcode.com/problems/coin-change-ii/submissions/2201519029/) |
 | 523 | [Continuous Subarray Sum](0523-continuous-subarray-sum.py) | [2026-11-23 16:05](https://leetcode.com/problems/continuous-subarray-sum/submissions/2202195978/) |
 | 540 | [Single Element in a Sorted Array](0540-single-element-in-a-sorted-array.py) | [2026-11-22 14:12](https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2201484951/) |
+| 542 | [01 Matrix](0542-01-matrix.py) | [2026-11-28 22:27](https://leetcode.com/problems/01-matrix/submissions/2205522017/) |
 | 543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree.py) | [2026-08-28 21:39](https://leetcode.com/problems/diameter-of-binary-tree/submissions/2123368930) |
 | 545 | [Boundary of Binary Tree](0545-boundary-of-binary-tree.py) | [2026-10-29 12:01](https://leetcode.com/problems/boundary-of-binary-tree/submissions/2184854171) |
 | 547 | [Number of Provinces](0547-number-of-provinces.py) | [2026-11-16 15:14](https://leetcode.com/problems/number-of-provinces/submissions/2197580812/) |

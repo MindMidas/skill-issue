@@ -320,6 +320,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 2461 | [Maximum Sum of Distinct Subarrays With Length K](2461-maximum-sum-of-distinct-subarrays-with-length-k.py) | [2026-11-27 11:30](https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k/submissions/2204670042/) |
 | 2483 | [Minimum Penalty for a Shop](2483-minimum-penalty-for-a-shop.py) | [2026-11-09 14:41](https://leetcode.com/problems/minimum-penalty-for-a-shop/submissions/2192733931/) |
 | 2502 | [Design Memory Allocator](2502-design-memory-allocator.py) | [2026-11-13 11:13](https://leetcode.com/problems/design-memory-allocator/submissions/2195404513/) |
+| 2542 | [Maximum Subsequence Score](2542-maximum-subsequence-score.py) | [2026-11-30 13:29](https://leetcode.com/problems/maximum-subsequence-score/submissions/2206685164/) |
 | 2551 | [Put Marbles in Bags](2551-put-marbles-in-bags.py) | [2026-11-02 19:05](https://leetcode.com/problems/put-marbles-in-bags/submissions/2188155106/) |
 | 2645 | [Minimum Additions to Make Valid String](2645-minimum-additions-to-make-valid-string.py) | [2026-11-02 14:21](https://leetcode.com/problems/minimum-additions-to-make-valid-string/submissions/2188061905/) |
 | 2671 | [Frequency Tracker](2671-frequency-tracker.py) | [2026-11-13 11:40](https://leetcode.com/problems/frequency-tracker/submissions/2195423742/) |

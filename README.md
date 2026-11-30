@@ -145,6 +145,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 295 | [Find Median from Data Stream](0295-find-median-from-data-stream.py) | [2026-09-01 19:59](https://leetcode.com/problems/find-median-from-data-stream/submissions/2127807191) |
 | 297 | [Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree.py) | [2026-08-30 14:38](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/submissions/2125391039) |
 | 303 | [Range Sum Query - Immutable](0303-range-sum-query-immutable.py) | [2026-11-04 12:53](https://leetcode.com/problems/range-sum-query-immutable/submissions/2189557354/) |
+| 312 | [Burst Balloons](0312-burst-balloons.py) | [2026-11-30 12:45](https://leetcode.com/problems/burst-balloons/submissions/2206653594/) |
 | 316 | [Remove Duplicate Letters](0316-remove-duplicate-letters.py) | [2026-11-04 12:25](https://leetcode.com/problems/remove-duplicate-letters/submissions/2189533362/) |
 | 322 | [Coin Change](0322-coin-change.py) | [2026-11-07 18:44](https://leetcode.com/problems/coin-change/submissions/2191614005/) |
 | 324 | [Wiggle Sort II](0324-wiggle-sort-ii.py) | [2026-11-02 10:52](https://leetcode.com/problems/wiggle-sort-ii/submissions/2187883729/) |

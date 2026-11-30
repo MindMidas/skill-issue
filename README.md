@@ -196,6 +196,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k.py) | [2026-11-03 12:25](https://leetcode.com/problems/subarray-sum-equals-k/submissions/2188803858/) |
 | 567 | [Permutation in String](0567-permutation-in-string.py) | [2026-08-24 15:26](https://leetcode.com/problems/permutation-in-string/submissions/2118903113) |
 | 572 | [Subtree of Another Tree](0572-subtree-of-another-tree.py) | [2026-08-29 12:45](https://leetcode.com/problems/subtree-of-another-tree/submissions/2124133091) |
+| 583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings.py) | [2026-11-30 14:16](https://leetcode.com/problems/delete-operation-for-two-strings/submissions/2206708838/) |
 | 605 | [Can Place Flowers](0605-can-place-flowers.py) | [2026-10-29 12:32](https://leetcode.com/problems/can-place-flowers/submissions/2184880237) |
 | 609 | [Find Duplicate File in System](0609-find-duplicate-file-in-system.py) | [2026-11-11 12:05](https://leetcode.com/problems/find-duplicate-file-in-system/submissions/2194049430/) |
 | 621 | [Task Scheduler](0621-task-scheduler.py) | [2026-09-01 15:04](https://leetcode.com/problems/task-scheduler/submissions/2127673871) |

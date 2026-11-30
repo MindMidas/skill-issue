@@ -72,6 +72,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 97 | [Interleaving String](0097-interleaving-string.py) | [2026-11-20 12:01](https://leetcode.com/problems/interleaving-string/submissions/2200115365/) |
 | 98 | [Validate Binary Search Tree](0098-validate-binary-search-tree.py) | [2026-08-29 15:31](https://leetcode.com/problems/validate-binary-search-tree/submissions/2124296791) |
 | 100 | [Same Tree](0100-same-tree.py) | [2026-08-29 12:03](https://leetcode.com/problems/same-tree/submissions/2124088308) |
+| 101 | [Symmetric Tree](0101-symmetric-tree.py) | [2026-11-30 13:47](https://leetcode.com/problems/symmetric-tree/submissions/2206695361/) |
 | 102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal.py) | [2026-08-29 14:07](https://leetcode.com/problems/binary-tree-level-order-traversal/submissions/2124224629) |
 | 103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal.py) | [2026-10-24 16:26](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/submissions/2180848501) |
 | 104 | [Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree.py) | [2026-08-28 21:21](https://leetcode.com/problems/maximum-depth-of-binary-tree/submissions/2123364496) |

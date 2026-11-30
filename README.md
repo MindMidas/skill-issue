@@ -138,6 +138,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree.py) | [2026-11-03 11:53](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/submissions/2188774696/) |
 | 238 | [Product of Array Except Self](0238-product-of-array-except-self.py) | [2026-08-11 17:38](https://leetcode.com/problems/product-of-array-except-self/submissions/2103453594) |
 | 239 | [Sliding Window Maximum](0239-sliding-window-maximum.py) | [2026-08-26 12:23](https://leetcode.com/problems/sliding-window-maximum/submissions/2121020513) |
+| 240 | [Search a 2D Matrix II](0240-search-a-2d-matrix-ii.py) | [2026-11-30 13:59](https://leetcode.com/problems/search-a-2d-matrix-ii/submissions/2206701303/) |
 | 242 | [Valid Anagram](0242-valid-anagram.py) | [2026-08-11 15:36](https://leetcode.com/problems/valid-anagram/submissions/2103383476) |
 | 253 | [Meeting Rooms II](0253-meeting-rooms-ii.py) | [2026-10-26 20:41](https://leetcode.com/problems/meeting-rooms-ii/submissions/2182667532) |
 | 268 | [Missing Number](0268-missing-number.py) | [2026-11-28 22:51](https://leetcode.com/problems/missing-number/submissions/2205546055/) |

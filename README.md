@@ -113,6 +113,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 167 | [Two Sum II - Input Array Is Sorted](0167-two-sum-ii-input-array-is-sorted.py) | [2026-11-16 14:46](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/2197570363/) |
 | 169 | [Majority Element](0169-majority-element.py) | [2026-11-08 17:32](https://leetcode.com/problems/majority-element/submissions/2192154601/) |
 | 173 | [Binary Search Tree Iterator](0173-binary-search-tree-iterator.py) | [2026-11-27 16:26](https://leetcode.com/problems/binary-search-tree-iterator/submissions/2204803936/) |
+| 179 | [Largest Number](0179-largest-number.py) | [2026-12-02 13:25](https://leetcode.com/problems/largest-number/submissions/2208148092/) |
 | 187 | [Repeated DNA Sequences](0187-repeated-dna-sequences.py) | [2026-11-25 11:44](https://leetcode.com/problems/repeated-dna-sequences/submissions/2203362448/) |
 | 189 | [Rotate Array](0189-rotate-array.py) | [2026-10-26 14:22](https://leetcode.com/problems/rotate-array/submissions/2182514280) |
 | 191 | [Number of 1 Bits](0191-number-of-1-bits.py) | [2026-11-16 14:37](https://leetcode.com/problems/number-of-1-bits/submissions/2197566610/) |

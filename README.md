@@ -136,6 +136,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 226 | [Invert Binary Tree](0226-invert-binary-tree.py) | [2026-08-28 20:22](https://leetcode.com/problems/invert-binary-tree/submissions/2123351051) |
 | 227 | [Basic Calculator II](0227-basic-calculator-ii.py) | [2026-11-07 12:59](https://leetcode.com/problems/basic-calculator-ii/submissions/2191495990) |
 | 230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst.py) | [2026-08-30 11:58](https://leetcode.com/problems/kth-smallest-element-in-a-bst/submissions/2125213987) |
+| 232 | [Implement Queue using Stacks](0232-implement-queue-using-stacks.py) | [2026-12-02 14:22](https://leetcode.com/problems/implement-queue-using-stacks/submissions/2208178269/) |
 | 234 | [Palindrome Linked List](0234-palindrome-linked-list.py) | [2026-12-02 13:39](https://leetcode.com/problems/palindrome-linked-list/submissions/2208156870/) |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](0235-lowest-common-ancestor-of-a-binary-search-tree.py) | [2026-08-29 13:17](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/submissions/2124167883) |
 | 236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree.py) | [2026-11-03 11:53](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/submissions/2188774696/) |

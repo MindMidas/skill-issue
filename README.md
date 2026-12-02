@@ -181,6 +181,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 435 | [Non-overlapping Intervals](0435-non-overlapping-intervals.py) | [2026-09-02 11:30](https://leetcode.com/problems/non-overlapping-intervals/submissions/2128609836) |
 | 437 | [Path Sum III](0437-path-sum-iii.py) | [2026-11-21 16:46](https://leetcode.com/problems/path-sum-iii/submissions/2200838993/) |
 | 438 | [Find All Anagrams in a String](0438-find-all-anagrams-in-a-string.py) | [2026-11-18 12:42](https://leetcode.com/problems/find-all-anagrams-in-a-string/submissions/2198866921/) |
+| 442 | [Find All Duplicates in an Array](0442-find-all-duplicates-in-an-array.py) | [2026-12-02 14:05](https://leetcode.com/problems/find-all-duplicates-in-an-array/submissions/2208170439/) |
 | 450 | [Delete Node in a BST](0450-delete-node-in-a-bst.py) | [2026-11-20 12:58](https://leetcode.com/problems/delete-node-in-a-bst/submissions/2200151260/) |
 | 451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency.py) | [2026-11-28 22:37](https://leetcode.com/problems/sort-characters-by-frequency/submissions/2205532263/) |
 | 456 | [132 Pattern](0456-132-pattern.py) | [2026-11-07 11:52](https://leetcode.com/problems/132-pattern/submissions/2191450666) |

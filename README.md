@@ -44,6 +44,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 40 | [Combination Sum II](0040-combination-sum-ii.py) | [2026-08-31 13:23](https://leetcode.com/problems/combination-sum-ii/submissions/2126404298) |
 | 41 | [First Missing Positive](0041-first-missing-positive.py) | [2026-10-25 16:13](https://leetcode.com/problems/first-missing-positive/submissions/2181718566) |
 | 42 | [Trapping Rain Water](0042-trapping-rain-water.py) | [2026-08-24 12:52](https://leetcode.com/problems/trapping-rain-water/submissions/2118714163) |
+| 43 | [Multiply Strings](0043-multiply-strings.py) | [2026-12-03 18:47](https://leetcode.com/problems/multiply-strings/submissions/2208953652/) |
 | 45 | [Jump Game II](0045-jump-game-ii.py) | [2026-09-02 14:00](https://leetcode.com/problems/jump-game-ii/submissions/2128812038) |
 | 46 | [Permutations](0046-permutations.py) | [2026-08-31 13:46](https://leetcode.com/problems/permutations/submissions/2126434353) |
 | 47 | [Permutations II](0047-permutations-ii.py) | [2026-11-19 16:05](https://leetcode.com/problems/permutations-ii/submissions/2199613219/) |

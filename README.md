@@ -33,6 +33,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array.py) | [2026-09-15 16:12](https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/2143044214) |
 | 27 | [Remove Element](0027-remove-element.py) | [2026-09-15 16:18](https://leetcode.com/problems/remove-element/submissions/2143047022) |
 | 28 | [Find the Index of the First Occurrence in a String](0028-find-the-index-of-the-first-occurrence-in-a-string.py) | [2026-12-03 12:22](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/submissions/2208809989/) |
+| 30 | [Substring with Concatenation of All Words](0030-substring-with-concatenation-of-all-words.py) | [2026-12-03 16:44](https://leetcode.com/problems/substring-with-concatenation-of-all-words/submissions/2208929979/) |
 | 31 | [Next Permutation](0031-next-permutation.py) | [2026-11-09 14:07](https://leetcode.com/problems/next-permutation/submissions/2192718788/) |
 | 33 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array.py) | [2026-08-26 20:30](https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/2121356853) |
 | 34 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array.py) | [2026-11-18 19:21](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/2199003686/) |

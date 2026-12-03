@@ -39,6 +39,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 34 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array.py) | [2026-11-18 19:21](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/submissions/2199003686/) |
 | 35 | [Search Insert Position](0035-search-insert-position.py) | [2026-11-07 13:16](https://leetcode.com/problems/search-insert-position/submissions/2191507668) |
 | 36 | [Valid Sudoku](0036-valid-sudoku.py) | [2026-08-11 18:26](https://leetcode.com/problems/valid-sudoku/submissions/2103470772) |
+| 38 | [Count and Say](0038-count-and-say.py) | [2026-12-03 17:49](https://leetcode.com/problems/count-and-say/submissions/2208942993/) |
 | 39 | [Combination Sum](0039-combination-sum.py) | [2026-08-31 13:03](https://leetcode.com/problems/combination-sum/submissions/2126377560) |
 | 40 | [Combination Sum II](0040-combination-sum-ii.py) | [2026-08-31 13:23](https://leetcode.com/problems/combination-sum-ii/submissions/2126404298) |
 | 41 | [First Missing Positive](0041-first-missing-positive.py) | [2026-10-25 16:13](https://leetcode.com/problems/first-missing-positive/submissions/2181718566) |

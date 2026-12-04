@@ -16,6 +16,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 6 | [Zigzag Conversion](0006-zigzag-conversion.py) | [2026-09-19 13:08](https://leetcode.com/problems/zigzag-conversion/submissions/2146869382) |
 | 7 | [Reverse Integer](0007-reverse-integer.py) | [2026-12-04 10:38](https://leetcode.com/problems/reverse-integer/submissions/2209435813/) |
 | 9 | [Palindrome Number](0009-palindrome-number.py) | [2026-09-27 18:23](https://leetcode.com/problems/palindrome-number/submissions/2155396428) |
+| 10 | [Regular Expression Matching](0010-regular-expression-matching.py) | [2026-12-04 11:17](https://leetcode.com/problems/regular-expression-matching/submissions/2209460555/) |
 | 11 | [Container With Most Water](0011-container-with-most-water.py) | [2026-08-23 20:41](https://leetcode.com/problems/container-with-most-water/submissions/2117888556) |
 | 12 | [Integer to Roman](0012-integer-to-roman.py) | [2026-09-21 14:38](https://leetcode.com/problems/integer-to-roman/submissions/2149018154) |
 | 13 | [Roman to Integer](0013-roman-to-integer.py) | [2026-11-02 18:41](https://leetcode.com/problems/roman-to-integer/submissions/2188149251/) |

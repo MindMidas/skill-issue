@@ -63,6 +63,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 59 | [Spiral Matrix II](0059-spiral-matrix-ii.py) | [2026-12-04 12:28](https://leetcode.com/problems/spiral-matrix-ii/submissions/2209511286/) |
 | 61 | [Rotate List](0061-rotate-list.py) | [2026-11-27 12:14](https://leetcode.com/problems/rotate-list/submissions/2204697067/) |
 | 62 | [Unique Paths](0062-unique-paths.py) | [2026-09-07 12:31](https://leetcode.com/problems/unique-paths/submissions/2134132946) |
+| 63 | [Unique Paths II](0063-unique-paths-ii.py) | [2026-12-04 15:04](https://leetcode.com/problems/unique-paths-ii/submissions/2209590731/) |
 | 68 | [Text Justification](0068-text-justification.py) | [2026-09-20 14:52](https://leetcode.com/problems/text-justification/submissions/2148019219) |
 | 70 | [Climbing Stairs](0070-climbing-stairs.py) | [2026-09-06 14:47](https://leetcode.com/problems/climbing-stairs/submissions/2133209434) |
 | 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes.py) | [2026-09-19 13:46](https://leetcode.com/problems/set-matrix-zeroes/submissions/2146907766) |

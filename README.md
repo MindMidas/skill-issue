@@ -53,6 +53,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 48 | [Rotate Image](0048-rotate-image.py) | [2026-09-07 15:50](https://leetcode.com/problems/rotate-image/submissions/2134366860) |
 | 49 | [Group Anagrams](0049-group-anagrams.py) | [2026-08-11 16:16](https://leetcode.com/problems/group-anagrams/submissions/2103412019) |
 | 51 | [N-Queens](0051-n-queens.py) | [2026-08-31 20:48](https://leetcode.com/problems/n-queens/submissions/2126667848) |
+| 52 | [N-Queens II](0052-n-queens-ii.py) | [2026-12-04 11:34](https://leetcode.com/problems/n-queens-ii/submissions/2209472202/) |
 | 53 | [Maximum Subarray](0053-maximum-subarray.py) | [2026-09-02 12:23](https://leetcode.com/problems/maximum-subarray/submissions/2128675181) |
 | 54 | [Spiral Matrix](0054-spiral-matrix.py) | [2026-10-26 12:21](https://leetcode.com/problems/spiral-matrix/submissions/2182392797) |
 | 55 | [Jump Game](0055-jump-game.py) | [2026-09-02 13:17](https://leetcode.com/problems/jump-game/submissions/2128749634) |

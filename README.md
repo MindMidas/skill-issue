@@ -60,6 +60,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 56 | [Merge Intervals](0056-merge-intervals.py) | [2026-09-02 10:54](https://leetcode.com/problems/merge-intervals/submissions/2128568528) |
 | 57 | [Insert Interval](0057-insert-interval.py) | [2026-09-01 20:50](https://leetcode.com/problems/insert-interval/submissions/2127824112) |
 | 58 | [Length of Last Word](0058-length-of-last-word.py) | [2026-11-04 11:53](https://leetcode.com/problems/length-of-last-word/submissions/2189505740/) |
+| 59 | [Spiral Matrix II](0059-spiral-matrix-ii.py) | [2026-12-04 12:28](https://leetcode.com/problems/spiral-matrix-ii/submissions/2209511286/) |
 | 61 | [Rotate List](0061-rotate-list.py) | [2026-11-27 12:14](https://leetcode.com/problems/rotate-list/submissions/2204697067/) |
 | 62 | [Unique Paths](0062-unique-paths.py) | [2026-09-07 12:31](https://leetcode.com/problems/unique-paths/submissions/2134132946) |
 | 68 | [Text Justification](0068-text-justification.py) | [2026-09-20 14:52](https://leetcode.com/problems/text-justification/submissions/2148019219) |

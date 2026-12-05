@@ -66,6 +66,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 63 | [Unique Paths II](0063-unique-paths-ii.py) | [2026-12-04 15:04](https://leetcode.com/problems/unique-paths-ii/submissions/2209590731/) |
 | 64 | [Minimum Path Sum](0064-minimum-path-sum.py) | [2026-12-04 15:26](https://leetcode.com/problems/minimum-path-sum/submissions/2209597553/) |
 | 66 | [Plus One](0066-plus-one.py) | [2026-12-05 15:16](https://leetcode.com/problems/plus-one/submissions/2210324976/) |
+| 67 | [Add Binary](0067-add-binary.py) | [2026-12-05 16:25](https://leetcode.com/problems/add-binary/submissions/2210344737/) |
 | 68 | [Text Justification](0068-text-justification.py) | [2026-09-20 14:52](https://leetcode.com/problems/text-justification/submissions/2148019219) |
 | 70 | [Climbing Stairs](0070-climbing-stairs.py) | [2026-09-06 14:47](https://leetcode.com/problems/climbing-stairs/submissions/2133209434) |
 | 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes.py) | [2026-09-19 13:46](https://leetcode.com/problems/set-matrix-zeroes/submissions/2146907766) |

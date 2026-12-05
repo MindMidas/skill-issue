@@ -70,6 +70,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 68 | [Text Justification](0068-text-justification.py) | [2026-09-20 14:52](https://leetcode.com/problems/text-justification/submissions/2148019219) |
 | 70 | [Climbing Stairs](0070-climbing-stairs.py) | [2026-09-06 14:47](https://leetcode.com/problems/climbing-stairs/submissions/2133209434) |
 | 71 | [Simplify Path](0071-simplify-path.py) | [2026-12-05 17:12](https://leetcode.com/problems/simplify-path/submissions/2210355514/) |
+| 72 | [Edit Distance](0072-edit-distance.py) | [2026-12-05 17:26](https://leetcode.com/problems/edit-distance/submissions/2210358359/) |
 | 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes.py) | [2026-09-19 13:46](https://leetcode.com/problems/set-matrix-zeroes/submissions/2146907766) |
 | 74 | [Search a 2D Matrix](0074-search-a-2d-matrix.py) | [2026-08-26 14:39](https://leetcode.com/problems/search-a-2d-matrix/submissions/2121191504) |
 | 76 | [Minimum Window Substring](0076-minimum-window-substring.py) | [2026-08-24 19:39](https://leetcode.com/problems/minimum-window-substring/submissions/2119013012) |

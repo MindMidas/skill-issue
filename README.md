@@ -73,6 +73,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 72 | [Edit Distance](0072-edit-distance.py) | [2026-12-05 17:26](https://leetcode.com/problems/edit-distance/submissions/2210358359/) |
 | 73 | [Set Matrix Zeroes](0073-set-matrix-zeroes.py) | [2026-09-19 13:46](https://leetcode.com/problems/set-matrix-zeroes/submissions/2146907766) |
 | 74 | [Search a 2D Matrix](0074-search-a-2d-matrix.py) | [2026-08-26 14:39](https://leetcode.com/problems/search-a-2d-matrix/submissions/2121191504) |
+| 75 | [Sort Colors](0075-sort-colors.py) | [2026-12-05 19:23](https://leetcode.com/problems/sort-colors/submissions/2210381725/) |
 | 76 | [Minimum Window Substring](0076-minimum-window-substring.py) | [2026-08-24 19:39](https://leetcode.com/problems/minimum-window-substring/submissions/2119013012) |
 | 78 | [Subsets](0078-subsets.py) | [2026-08-31 12:53](https://leetcode.com/problems/subsets/submissions/2126363615) |
 | 79 | [Word Search](0079-word-search.py) | [2026-08-31 16:05](https://leetcode.com/problems/word-search/submissions/2126566263) |

@@ -88,6 +88,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 91 | [Decode Ways](0091-decode-ways.py) | [2026-11-21 14:55](https://leetcode.com/problems/decode-ways/submissions/2200808643/) |
 | 92 | [Reverse Linked List II](0092-reverse-linked-list-ii.py) | [2026-10-24 15:49](https://leetcode.com/problems/reverse-linked-list-ii/submissions/2180830952) |
 | 93 | [Restore IP Addresses](0093-restore-ip-addresses.py) | [2026-11-18 19:09](https://leetcode.com/problems/restore-ip-addresses/submissions/2199001330/) |
+| 94 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal.py) | [2026-12-06 18:21](https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2211078267/) |
 | 97 | [Interleaving String](0097-interleaving-string.py) | [2026-11-20 12:01](https://leetcode.com/problems/interleaving-string/submissions/2200115365/) |
 | 98 | [Validate Binary Search Tree](0098-validate-binary-search-tree.py) | [2026-08-29 15:31](https://leetcode.com/problems/validate-binary-search-tree/submissions/2124296791) |
 | 100 | [Same Tree](0100-same-tree.py) | [2026-08-29 12:03](https://leetcode.com/problems/same-tree/submissions/2124088308) |

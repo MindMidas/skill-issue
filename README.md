@@ -83,6 +83,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 83 | [Remove Duplicates from Sorted List](0083-remove-duplicates-from-sorted-list.py) | [2026-12-06 13:12](https://leetcode.com/problems/remove-duplicates-from-sorted-list/submissions/2210977810/) |
 | 84 | [Largest Rectangle in Histogram](0084-largest-rectangle-in-histogram.py) | [2026-08-23 16:24](https://leetcode.com/problems/largest-rectangle-in-histogram/submissions/2117801406) |
 | 86 | [Partition List](0086-partition-list.py) | [2026-11-22 12:16](https://leetcode.com/problems/partition-list/submissions/2201418466/) |
+| 88 | [Merge Sorted Array](0088-merge-sorted-array.py) | [2026-12-06 16:14](https://leetcode.com/problems/merge-sorted-array/submissions/2211049733/) |
 | 90 | [Subsets II](0090-subsets-ii.py) | [2026-08-31 13:53](https://leetcode.com/problems/subsets-ii/submissions/2126444122) |
 | 91 | [Decode Ways](0091-decode-ways.py) | [2026-11-21 14:55](https://leetcode.com/problems/decode-ways/submissions/2200808643/) |
 | 92 | [Reverse Linked List II](0092-reverse-linked-list-ii.py) | [2026-10-24 15:49](https://leetcode.com/problems/reverse-linked-list-ii/submissions/2180830952) |

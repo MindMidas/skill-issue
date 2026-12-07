@@ -91,6 +91,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 94 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal.py) | [2026-12-06 18:21](https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2211078267/) |
 | 97 | [Interleaving String](0097-interleaving-string.py) | [2026-11-20 12:01](https://leetcode.com/problems/interleaving-string/submissions/2200115365/) |
 | 98 | [Validate Binary Search Tree](0098-validate-binary-search-tree.py) | [2026-08-29 15:31](https://leetcode.com/problems/validate-binary-search-tree/submissions/2124296791) |
+| 99 | [Recover Binary Search Tree](0099-recover-binary-search-tree.py) | [2026-12-07 10:54](https://leetcode.com/problems/recover-binary-search-tree/submissions/2211637490/) |
 | 100 | [Same Tree](0100-same-tree.py) | [2026-08-29 12:03](https://leetcode.com/problems/same-tree/submissions/2124088308) |
 | 101 | [Symmetric Tree](0101-symmetric-tree.py) | [2026-11-30 13:47](https://leetcode.com/problems/symmetric-tree/submissions/2206695361/) |
 | 102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal.py) | [2026-08-29 14:07](https://leetcode.com/problems/binary-tree-level-order-traversal/submissions/2124224629) |

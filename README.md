@@ -106,6 +106,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 110 | [Balanced Binary Tree](0110-balanced-binary-tree.py) | [2026-08-28 21:59](https://leetcode.com/problems/balanced-binary-tree/submissions/2123374062) |
 | 111 | [Minimum Depth of Binary Tree](0111-minimum-depth-of-binary-tree.py) | [2026-12-07 14:34](https://leetcode.com/problems/minimum-depth-of-binary-tree/submissions/2211803339/) |
 | 112 | [Path Sum](0112-path-sum.py) | [2026-11-30 13:03](https://leetcode.com/problems/path-sum/submissions/2206667253/) |
+| 113 | [Path Sum II](0113-path-sum-ii.py) | [2026-12-07 14:59](https://leetcode.com/problems/path-sum-ii/submissions/2211814008/) |
 | 114 | [Flatten Binary Tree to Linked List](0114-flatten-binary-tree-to-linked-list.py) | [2026-11-24 18:17](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/submissions/2202886480/) |
 | 116 | [Populating Next Right Pointers in Each Node](0116-populating-next-right-pointers-in-each-node.py) | [2026-12-01 11:01](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/submissions/2207302328/) |
 | 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock.py) | [2026-08-24 13:36](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/2118776815) |

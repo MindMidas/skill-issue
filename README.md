@@ -111,6 +111,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 116 | [Populating Next Right Pointers in Each Node](0116-populating-next-right-pointers-in-each-node.py) | [2026-12-01 11:01](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/submissions/2207302328/) |
 | 117 | [Populating Next Right Pointers in Each Node II](0117-populating-next-right-pointers-in-each-node-ii.py) | [2026-12-07 16:42](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/submissions/2211846176/) |
 | 118 | [Pascal's Triangle](0118-pascals-triangle.py) | [2026-12-07 16:59](https://leetcode.com/problems/pascals-triangle/submissions/2211850432/) |
+| 119 | [Pascal's Triangle II](0119-pascals-triangle-ii.py) | [2026-12-07 17:22](https://leetcode.com/problems/pascals-triangle-ii/submissions/2211855734/) |
 | 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock.py) | [2026-08-24 13:36](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/2118776815) |
 | 124 | [Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum.py) | [2026-08-30 15:56](https://leetcode.com/problems/binary-tree-maximum-path-sum/submissions/2125447444) |
 | 125 | [Valid Palindrome](0125-valid-palindrome.py) | [2026-08-23 16:30](https://leetcode.com/problems/valid-palindrome/submissions/2117804420) |

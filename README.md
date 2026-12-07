@@ -114,6 +114,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 119 | [Pascal's Triangle II](0119-pascals-triangle-ii.py) | [2026-12-07 17:22](https://leetcode.com/problems/pascals-triangle-ii/submissions/2211855734/) |
 | 120 | [Triangle](0120-triangle.py) | [2026-12-07 17:36](https://leetcode.com/problems/triangle/submissions/2211858604/) |
 | 121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock.py) | [2026-08-24 13:36](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/2118776815) |
+| 122 | [Best Time to Buy and Sell Stock II](0122-best-time-to-buy-and-sell-stock-ii.py) | [2026-12-07 17:58](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/submissions/2211863236/) |
 | 124 | [Binary Tree Maximum Path Sum](0124-binary-tree-maximum-path-sum.py) | [2026-08-30 15:56](https://leetcode.com/problems/binary-tree-maximum-path-sum/submissions/2125447444) |
 | 125 | [Valid Palindrome](0125-valid-palindrome.py) | [2026-08-23 16:30](https://leetcode.com/problems/valid-palindrome/submissions/2117804420) |
 | 126 | [Word Ladder II](0126-word-ladder-ii.py) | [2026-10-26 13:06](https://leetcode.com/problems/word-ladder-ii/submissions/2182437165) |

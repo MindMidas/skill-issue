@@ -128,6 +128,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 134 | [Gas Station](0134-gas-station.py) | [2026-09-03 11:49](https://leetcode.com/problems/gas-station/submissions/2129787955) |
 | 135 | [Candy](0135-candy.py) | [2026-12-02 14:36](https://leetcode.com/problems/candy/submissions/2208184559/) |
 | 136 | [Single Number](0136-single-number.py) | [2026-11-04 16:07](https://leetcode.com/problems/single-number/submissions/2189659529/) |
+| 137 | [Single Number II](0137-single-number-ii.py) | [2026-12-08 10:13](https://leetcode.com/problems/single-number-ii/submissions/2212445548/) |
 | 138 | [Copy List with Random Pointer](0138-copy-list-with-random-pointer.py) | [2026-08-27 18:18](https://leetcode.com/problems/copy-list-with-random-pointer/submissions/2122390328) |
 | 139 | [Word Break](0139-word-break.py) | [2026-10-26 13:44](https://leetcode.com/problems/word-break/submissions/2182475971) |
 | 140 | [Word Break II](0140-word-break-ii.py) | [2026-11-05 14:47](https://leetcode.com/problems/word-break-ii/submissions/2190330879/) |

@@ -139,6 +139,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal.py) | [2026-12-08 11:11](https://leetcode.com/problems/binary-tree-preorder-traversal/submissions/2212494272/) |
 | 145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal.py) | [2026-12-08 11:50](https://leetcode.com/problems/binary-tree-postorder-traversal/submissions/2212530035/) |
 | 146 | [LRU Cache](0146-lru-cache.py) | [2026-09-08 13:42](https://leetcode.com/problems/lru-cache/submissions/2135463558) |
+| 147 | [Insertion Sort List](0147-insertion-sort-list.py) | [2026-12-08 12:24](https://leetcode.com/problems/insertion-sort-list/submissions/2212562714/) |
 | 148 | [Sort List](0148-sort-list.py) | [2026-11-19 18:28](https://leetcode.com/problems/sort-list/submissions/2199645597/) |
 | 150 | [Evaluate Reverse Polish Notation](0150-evaluate-reverse-polish-notation.py) | [2026-08-12 13:52](https://leetcode.com/problems/evaluate-reverse-polish-notation/submissions/2104580217) |
 | 151 | [Reverse Words in a String](0151-reverse-words-in-a-string.py) | [2026-11-07 11:23](https://leetcode.com/problems/reverse-words-in-a-string/submissions/2191431908) |

@@ -250,6 +250,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 617 | [Merge Two Binary Trees](0617-merge-two-binary-trees.py) | [2026-12-09 16:38](https://leetcode.com/problems/merge-two-binary-trees/submissions/2213491477/) |
 | 621 | [Task Scheduler](0621-task-scheduler.py) | [2026-09-01 15:04](https://leetcode.com/problems/task-scheduler/submissions/2127673871) |
 | 636 | [Exclusive Time of Functions](0636-exclusive-time-of-functions.py) | [2026-09-21 18:53](https://leetcode.com/problems/exclusive-time-of-functions/submissions/2149147574) |
+| 637 | [Average of Levels in Binary Tree](0637-average-of-levels-in-binary-tree.py) | [2026-12-09 16:44](https://leetcode.com/problems/average-of-levels-in-binary-tree/submissions/2213492923/) |
 | 642 | [Design Search Autocomplete System](0642-design-search-autocomplete-system.py) | [2026-11-07 12:20](https://leetcode.com/problems/design-search-autocomplete-system/submissions/2191469378) |
 | 643 | [Maximum Average Subarray I](0643-maximum-average-subarray-i.py) | [2026-12-09 13:11](https://leetcode.com/problems/maximum-average-subarray-i/submissions/2213406935/) |
 | 647 | [Palindromic Substrings](0647-palindromic-substrings.py) | [2026-09-06 17:04](https://leetcode.com/problems/palindromic-substrings/submissions/2133292742) |

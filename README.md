@@ -278,6 +278,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 785 | [Is Graph Bipartite?](0785-is-graph-bipartite.py) | [2026-11-22 13:07](https://leetcode.com/problems/is-graph-bipartite/submissions/2201450813/) |
 | 787 | [Cheapest Flights Within K Stops](0787-cheapest-flights-within-k-stops.py) | [2026-09-06 14:23](https://leetcode.com/problems/cheapest-flights-within-k-stops/submissions/2133186218) |
 | 811 | [Subdomain Visit Count](0811-subdomain-visit-count.py) | [2026-11-11 15:18](https://leetcode.com/problems/subdomain-visit-count/submissions/2194162750/) |
+| 844 | [Backspace String Compare](0844-backspace-string-compare.py) | [2026-12-09 12:54](https://leetcode.com/problems/backspace-string-compare/submissions/2213393674/) |
 | 846 | [Hand of Straights](0846-hand-of-straights.py) | [2026-09-03 14:29](https://leetcode.com/problems/hand-of-straights/submissions/2129988458) |
 | 853 | [Car Fleet](0853-car-fleet.py) | [2026-08-23 15:42](https://leetcode.com/problems/car-fleet/submissions/2117776202) |
 | 863 | [All Nodes Distance K in Binary Tree](0863-all-nodes-distance-k-in-binary-tree.py) | [2026-11-06 14:01](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/submissions/2190916716/) |

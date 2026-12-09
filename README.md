@@ -249,6 +249,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 621 | [Task Scheduler](0621-task-scheduler.py) | [2026-09-01 15:04](https://leetcode.com/problems/task-scheduler/submissions/2127673871) |
 | 636 | [Exclusive Time of Functions](0636-exclusive-time-of-functions.py) | [2026-09-21 18:53](https://leetcode.com/problems/exclusive-time-of-functions/submissions/2149147574) |
 | 642 | [Design Search Autocomplete System](0642-design-search-autocomplete-system.py) | [2026-11-07 12:20](https://leetcode.com/problems/design-search-autocomplete-system/submissions/2191469378) |
+| 643 | [Maximum Average Subarray I](0643-maximum-average-subarray-i.py) | [2026-12-09 13:11](https://leetcode.com/problems/maximum-average-subarray-i/submissions/2213406935/) |
 | 647 | [Palindromic Substrings](0647-palindromic-substrings.py) | [2026-09-06 17:04](https://leetcode.com/problems/palindromic-substrings/submissions/2133292742) |
 | 658 | [Find K Closest Elements](0658-find-k-closest-elements.py) | [2026-11-24 15:38](https://leetcode.com/problems/find-k-closest-elements/submissions/2202847947/) |
 | 662 | [Maximum Width of Binary Tree](0662-maximum-width-of-binary-tree.py) | [2026-11-18 19:53](https://leetcode.com/problems/maximum-width-of-binary-tree/submissions/2199011015/) |

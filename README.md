@@ -376,6 +376,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 2671 | [Frequency Tracker](2671-frequency-tracker.py) | [2026-11-13 11:40](https://leetcode.com/problems/frequency-tracker/submissions/2195423742/) |
 | 2697 | [Lexicographically Smallest Palindrome](2697-lexicographically-smallest-palindrome.py) | [2026-09-21 19:30](https://leetcode.com/problems/lexicographically-smallest-palindrome/submissions/2149157566) |
 | 2712 | [Minimum Cost to Make All Characters Equal](2712-minimum-cost-to-make-all-characters-equal.py) | [2026-11-04 15:00](https://leetcode.com/problems/minimum-cost-to-make-all-characters-equal/submissions/2189634602/) |
+| 2747 | [Count Zero Request Servers](2747-count-zero-request-servers.py) | [2026-12-09 10:37](https://leetcode.com/problems/count-zero-request-servers/submissions/2213281356/) |
 | 2768 | [Number of Black Blocks](2768-number-of-black-blocks.py) | [2026-11-10 13:41](https://leetcode.com/problems/number-of-black-blocks/submissions/2193407446/) |
 | 2938 | [Separate Black and White Balls](2938-separate-black-and-white-balls.py) | [2026-11-04 11:42](https://leetcode.com/problems/separate-black-and-white-balls/submissions/2189496583/) |
 | 3413 | [Maximum Coins From K Consecutive Bags](3413-maximum-coins-from-k-consecutive-bags.py) | [2026-11-03 10:58](https://leetcode.com/problems/maximum-coins-from-k-consecutive-bags/submissions/2188726520/) |

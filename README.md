@@ -272,6 +272,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 739 | [Daily Temperatures](0739-daily-temperatures.py) | [2026-08-16 19:50](https://leetcode.com/problems/daily-temperatures/submissions/2109529459) |
 | 740 | [Delete and Earn](0740-delete-and-earn.py) | [2026-11-01 16:40](https://leetcode.com/problems/delete-and-earn/submissions/2187316599/) |
 | 743 | [Network Delay Time](0743-network-delay-time.py) | [2026-09-05 15:26](https://leetcode.com/problems/network-delay-time/submissions/2132106135) |
+| 744 | [Find Smallest Letter Greater Than Target](0744-find-smallest-letter-greater-than-target.py) | [2026-12-09 13:37](https://leetcode.com/problems/find-smallest-letter-greater-than-target/submissions/2213425683/) |
 | 746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs.py) | [2026-09-06 15:01](https://leetcode.com/problems/min-cost-climbing-stairs/submissions/2133220952) |
 | 752 | [Open the Lock](0752-open-the-lock.py) | [2026-11-18 12:16](https://leetcode.com/problems/open-the-lock/submissions/2198847976/) |
 | 763 | [Partition Labels](0763-partition-labels.py) | [2026-09-03 15:40](https://leetcode.com/problems/partition-labels/submissions/2130050450) |

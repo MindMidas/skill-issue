@@ -210,6 +210,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 377 | [Combination Sum IV](0377-combination-sum-iv.py) | [2026-11-25 10:03](https://leetcode.com/problems/combination-sum-iv/submissions/2203296817/) |
 | 380 | [Insert Delete GetRandom O(1)](0380-insert-delete-getrandom-o1.py) | [2026-11-07 18:15](https://leetcode.com/problems/insert-delete-getrandom-o1/submissions/2191608391/) |
 | 387 | [First Unique Character in a String](0387-first-unique-character-in-a-string.py) | [2026-11-07 18:51](https://leetcode.com/problems/first-unique-character-in-a-string/submissions/2191615578/) |
+| 392 | [Is Subsequence](0392-is-subsequence.py) | [2026-12-09 13:23](https://leetcode.com/problems/is-subsequence/submissions/2213416354/) |
 | 394 | [Decode String](0394-decode-string.py) | [2026-10-25 12:55](https://leetcode.com/problems/decode-string/submissions/2181573318) |
 | 402 | [Remove K Digits](0402-remove-k-digits.py) | [2026-11-03 17:39](https://leetcode.com/problems/remove-k-digits/submissions/2188962482/) |
 | 406 | [Queue Reconstruction by Height](0406-queue-reconstruction-by-height.py) | [2026-11-24 16:55](https://leetcode.com/problems/queue-reconstruction-by-height/submissions/2202868461/) |

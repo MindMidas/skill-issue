@@ -247,6 +247,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings.py) | [2026-11-30 14:16](https://leetcode.com/problems/delete-operation-for-two-strings/submissions/2206708838/) |
 | 605 | [Can Place Flowers](0605-can-place-flowers.py) | [2026-10-29 12:32](https://leetcode.com/problems/can-place-flowers/submissions/2184880237) |
 | 609 | [Find Duplicate File in System](0609-find-duplicate-file-in-system.py) | [2026-11-11 12:05](https://leetcode.com/problems/find-duplicate-file-in-system/submissions/2194049430/) |
+| 617 | [Merge Two Binary Trees](0617-merge-two-binary-trees.py) | [2026-12-09 16:38](https://leetcode.com/problems/merge-two-binary-trees/submissions/2213491477/) |
 | 621 | [Task Scheduler](0621-task-scheduler.py) | [2026-09-01 15:04](https://leetcode.com/problems/task-scheduler/submissions/2127673871) |
 | 636 | [Exclusive Time of Functions](0636-exclusive-time-of-functions.py) | [2026-09-21 18:53](https://leetcode.com/problems/exclusive-time-of-functions/submissions/2149147574) |
 | 642 | [Design Search Autocomplete System](0642-design-search-autocomplete-system.py) | [2026-11-07 12:20](https://leetcode.com/problems/design-search-autocomplete-system/submissions/2191469378) |

@@ -212,6 +212,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 355 | [Design Twitter](0355-design-twitter.py) | [2026-09-01 15:36](https://leetcode.com/problems/design-twitter/submissions/2127699368) |
 | 371 | [Sum of Two Integers](0371-sum-of-two-integers.py) | [2026-11-18 19:31](https://leetcode.com/problems/sum-of-two-integers/submissions/2199005943/) |
 | 377 | [Combination Sum IV](0377-combination-sum-iv.py) | [2026-11-25 10:03](https://leetcode.com/problems/combination-sum-iv/submissions/2203296817/) |
+| 378 | [Kth Smallest Element in a Sorted Matrix](0378-kth-smallest-element-in-a-sorted-matrix.py) | [2026-12-10 14:43](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/submissions/2214250111/) |
 | 380 | [Insert Delete GetRandom O(1)](0380-insert-delete-getrandom-o1.py) | [2026-11-07 18:15](https://leetcode.com/problems/insert-delete-getrandom-o1/submissions/2191608391/) |
 | 387 | [First Unique Character in a String](0387-first-unique-character-in-a-string.py) | [2026-11-07 18:51](https://leetcode.com/problems/first-unique-character-in-a-string/submissions/2191615578/) |
 | 392 | [Is Subsequence](0392-is-subsequence.py) | [2026-12-09 13:23](https://leetcode.com/problems/is-subsequence/submissions/2213416354/) |

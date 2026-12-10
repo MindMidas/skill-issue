@@ -317,6 +317,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1019 | [Next Greater Node In Linked List](1019-next-greater-node-in-linked-list.py) | [2026-11-23 16:57](https://leetcode.com/problems/next-greater-node-in-linked-list/submissions/2202209452/) |
 | 1029 | [Two City Scheduling](1029-two-city-scheduling.py) | [2026-11-23 13:12](https://leetcode.com/problems/two-city-scheduling/submissions/2202122805/) |
 | 1046 | [Last Stone Weight](1046-last-stone-weight.py) | [2026-09-01 13:40](https://leetcode.com/problems/last-stone-weight/submissions/2127568410) |
+| 1071 | [Greatest Common Divisor of Strings](1071-greatest-common-divisor-of-strings.py) | [2026-12-09 21:18](https://leetcode.com/problems/greatest-common-divisor-of-strings/submissions/2213551239/) |
 | 1087 | [Brace Expansion](1087-brace-expansion.py) | [2026-11-10 14:10](https://leetcode.com/problems/brace-expansion/submissions/2193422185/) |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix.py) | [2026-11-23 13:33](https://leetcode.com/problems/shortest-path-in-binary-matrix/submissions/2202136473/) |
 | 1094 | [Car Pooling](1094-car-pooling.py) | [2026-11-13 10:28](https://leetcode.com/problems/car-pooling/submissions/2195375160/) |

@@ -203,6 +203,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 337 | [House Robber III](0337-house-robber-iii.py) | [2026-11-23 11:26](https://leetcode.com/problems/house-robber-iii/submissions/2202045759/) |
 | 338 | [Counting Bits](0338-counting-bits.py) | [2026-11-16 14:23](https://leetcode.com/problems/counting-bits/submissions/2197560286/) |
 | 344 | [Reverse String](0344-reverse-string.py) | [2026-11-04 12:33](https://leetcode.com/problems/reverse-string/submissions/2189539741/) |
+| 345 | [Reverse Vowels of a String](0345-reverse-vowels-of-a-string.py) | [2026-12-09 21:36](https://leetcode.com/problems/reverse-vowels-of-a-string/submissions/2213556986/) |
 | 347 | [Top K Frequent Elements](0347-top-k-frequent-elements.py) | [2026-08-11 16:37](https://leetcode.com/problems/top-k-frequent-elements/submissions/2103424602) |
 | 349 | [Intersection of Two Arrays](0349-intersection-of-two-arrays.py) | [2026-11-05 15:01](https://leetcode.com/problems/intersection-of-two-arrays/submissions/2190336232/) |
 | 354 | [Russian Doll Envelopes](0354-russian-doll-envelopes.py) | [2026-12-01 10:09](https://leetcode.com/problems/russian-doll-envelopes/submissions/2207265311/) |

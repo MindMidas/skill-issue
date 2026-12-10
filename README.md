@@ -196,6 +196,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 312 | [Burst Balloons](0312-burst-balloons.py) | [2026-11-30 12:45](https://leetcode.com/problems/burst-balloons/submissions/2206653594/) |
 | 316 | [Remove Duplicate Letters](0316-remove-duplicate-letters.py) | [2026-11-04 12:25](https://leetcode.com/problems/remove-duplicate-letters/submissions/2189533362/) |
 | 322 | [Coin Change](0322-coin-change.py) | [2026-11-07 18:44](https://leetcode.com/problems/coin-change/submissions/2191614005/) |
+| 323 | [Number of Connected Components in an Undirected Graph](0323-number-of-connected-components-in-an-undirected-graph.py) | [2026-12-10 11:39](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/submissions/2214127959/) |
 | 324 | [Wiggle Sort II](0324-wiggle-sort-ii.py) | [2026-11-02 10:52](https://leetcode.com/problems/wiggle-sort-ii/submissions/2187883729/) |
 | 328 | [Odd Even Linked List](0328-odd-even-linked-list.py) | [2026-11-24 14:41](https://leetcode.com/problems/odd-even-linked-list/submissions/2202828384/) |
 | 329 | [Longest Increasing Path in a Matrix](0329-longest-increasing-path-in-a-matrix.py) | [2026-10-25 11:57](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/submissions/2181525492) |

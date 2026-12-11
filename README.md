@@ -187,6 +187,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 253 | [Meeting Rooms II](0253-meeting-rooms-ii.py) | [2026-10-26 20:41](https://leetcode.com/problems/meeting-rooms-ii/submissions/2182667532) |
 | 261 | [Graph Valid Tree](0261-graph-valid-tree.py) | [2026-12-10 11:24](https://leetcode.com/problems/graph-valid-tree/submissions/2214115416/) |
 | 268 | [Missing Number](0268-missing-number.py) | [2026-11-28 22:51](https://leetcode.com/problems/missing-number/submissions/2205546055/) |
+| 271 | [Encode and Decode Strings](0271-encode-and-decode-strings.py) | [2026-12-11 16:01](https://leetcode.com/problems/encode-and-decode-strings/submissions/2215019531/) |
 | 279 | [Perfect Squares](0279-perfect-squares.py) | [2026-11-26 11:26](https://leetcode.com/problems/perfect-squares/submissions/2204027869/) |
 | 283 | [Move Zeroes](0283-move-zeroes.py) | [2026-11-03 16:42](https://leetcode.com/problems/move-zeroes/submissions/2188947505/) |
 | 287 | [Find the Duplicate Number](0287-find-the-duplicate-number.py) | [2026-08-28 17:19](https://leetcode.com/problems/find-the-duplicate-number/submissions/2123302074) |

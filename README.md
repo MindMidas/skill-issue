@@ -155,6 +155,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 179 | [Largest Number](0179-largest-number.py) | [2026-12-02 13:25](https://leetcode.com/problems/largest-number/submissions/2208148092/) |
 | 187 | [Repeated DNA Sequences](0187-repeated-dna-sequences.py) | [2026-11-25 11:44](https://leetcode.com/problems/repeated-dna-sequences/submissions/2203362448/) |
 | 189 | [Rotate Array](0189-rotate-array.py) | [2026-10-26 14:22](https://leetcode.com/problems/rotate-array/submissions/2182514280) |
+| 190 | [Reverse Bits](0190-reverse-bits.py) | [2026-12-12 15:09](https://leetcode.com/problems/reverse-bits/submissions/2215670801/) |
 | 191 | [Number of 1 Bits](0191-number-of-1-bits.py) | [2026-11-16 14:37](https://leetcode.com/problems/number-of-1-bits/submissions/2197566610/) |
 | 198 | [House Robber](0198-house-robber.py) | [2026-09-06 16:07](https://leetcode.com/problems/house-robber/submissions/2133264380) |
 | 199 | [Binary Tree Right Side View](0199-binary-tree-right-side-view.py) | [2026-08-29 14:24](https://leetcode.com/problems/binary-tree-right-side-view/submissions/2124242450) |

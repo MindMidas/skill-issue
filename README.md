@@ -15,6 +15,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 5 | [Longest Palindromic Substring](0005-longest-palindromic-substring.py) | [2026-09-06 16:47](https://leetcode.com/problems/longest-palindromic-substring/submissions/2133285272) |
 | 6 | [Zigzag Conversion](0006-zigzag-conversion.py) | [2026-09-19 13:08](https://leetcode.com/problems/zigzag-conversion/submissions/2146869382) |
 | 7 | [Reverse Integer](0007-reverse-integer.py) | [2026-12-04 10:38](https://leetcode.com/problems/reverse-integer/submissions/2209435813/) |
+| 8 | [String to Integer (atoi)](0008-string-to-integer-atoi.py) | [2026-12-13 15:05](https://leetcode.com/problems/string-to-integer-atoi/submissions/2216416012/) |
 | 9 | [Palindrome Number](0009-palindrome-number.py) | [2026-09-27 18:23](https://leetcode.com/problems/palindrome-number/submissions/2155396428) |
 | 10 | [Regular Expression Matching](0010-regular-expression-matching.py) | [2026-12-04 11:17](https://leetcode.com/problems/regular-expression-matching/submissions/2209460555/) |
 | 11 | [Container With Most Water](0011-container-with-most-water.py) | [2026-08-23 20:41](https://leetcode.com/problems/container-with-most-water/submissions/2117888556) |

@@ -381,6 +381,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 2166 | [Design Bitset](2166-design-bitset.py) | [2026-11-15 12:43](https://leetcode.com/problems/design-bitset/submissions/2196801276/) |
 | 2208 | [Minimum Operations to Halve Array Sum](2208-minimum-operations-to-halve-array-sum.py) | [2026-10-23 15:00](https://leetcode.com/problems/minimum-operations-to-halve-array-sum/submissions/2179954773) |
 | 2232 | [Minimize Result by Adding Parentheses to Expression](2232-minimize-result-by-adding-parentheses-to-expression.py) | [2026-12-14 11:58](https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression/submissions/2217062250/) |
+| 2237 | [Count Positions on Street With Required Brightness](2237-count-positions-on-street-with-required-brightness.py) | [2026-12-14 16:00](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/submissions/2217193217/) |
 | 2241 | [Design an ATM Machine](2241-design-an-atm-machine.py) | [2026-11-10 18:27](https://leetcode.com/problems/design-an-atm-machine/submissions/2193502018/) |
 | 2243 | [Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string.py) | [2026-12-14 11:19](https://leetcode.com/problems/calculate-digit-sum-of-a-string/submissions/2217029697/) |
 | 2296 | [Design a Text Editor](2296-design-a-text-editor.py) | [2026-11-14 13:45](https://leetcode.com/problems/design-a-text-editor/submissions/2196137062/) |

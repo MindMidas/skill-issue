@@ -245,6 +245,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence.py) | [2026-10-29 11:25](https://leetcode.com/problems/longest-palindromic-subsequence/submissions/2184825452) |
 | 518 | [Coin Change II](0518-coin-change-ii.py) | [2026-11-22 15:50](https://leetcode.com/problems/coin-change-ii/submissions/2201519029/) |
 | 523 | [Continuous Subarray Sum](0523-continuous-subarray-sum.py) | [2026-11-23 16:05](https://leetcode.com/problems/continuous-subarray-sum/submissions/2202195978/) |
+| 539 | [Minimum Time Difference](0539-minimum-time-difference.py) | [2026-12-15 10:44](https://leetcode.com/problems/minimum-time-difference/submissions/2217777707/) |
 | 540 | [Single Element in a Sorted Array](0540-single-element-in-a-sorted-array.py) | [2026-11-22 14:12](https://leetcode.com/problems/single-element-in-a-sorted-array/submissions/2201484951/) |
 | 542 | [01 Matrix](0542-01-matrix.py) | [2026-11-28 22:27](https://leetcode.com/problems/01-matrix/submissions/2205522017/) |
 | 543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree.py) | [2026-08-28 21:39](https://leetcode.com/problems/diameter-of-binary-tree/submissions/2123368930) |

@@ -53,6 +53,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 47 | [Permutations II](0047-permutations-ii.py) | [2026-11-19 16:05](https://leetcode.com/problems/permutations-ii/submissions/2199613219/) |
 | 48 | [Rotate Image](0048-rotate-image.py) | [2026-09-07 15:50](https://leetcode.com/problems/rotate-image/submissions/2134366860) |
 | 49 | [Group Anagrams](0049-group-anagrams.py) | [2026-08-11 16:16](https://leetcode.com/problems/group-anagrams/submissions/2103412019) |
+| 50 | [Pow(x, n)](0050-powx-n.py) | [2026-12-16 13:46](https://leetcode.com/problems/powx-n/submissions/2218668962/) |
 | 51 | [N-Queens](0051-n-queens.py) | [2026-08-31 20:48](https://leetcode.com/problems/n-queens/submissions/2126667848) |
 | 52 | [N-Queens II](0052-n-queens-ii.py) | [2026-12-04 11:34](https://leetcode.com/problems/n-queens-ii/submissions/2209472202/) |
 | 53 | [Maximum Subarray](0053-maximum-subarray.py) | [2026-09-02 12:23](https://leetcode.com/problems/maximum-subarray/submissions/2128675181) |

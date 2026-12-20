@@ -376,6 +376,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1845 | [Seat Reservation Manager](1845-seat-reservation-manager.py) | [2026-11-12 13:35](https://leetcode.com/problems/seat-reservation-manager/submissions/2194848180/) |
 | 1851 | [Minimum Interval to Include Each Query](1851-minimum-interval-to-include-each-query.py) | [2026-09-02 12:06](https://leetcode.com/problems/minimum-interval-to-include-each-query/submissions/2128653002) |
 | 1899 | [Merge Triplets to Form Target Triplet](1899-merge-triplets-to-form-target-triplet.py) | [2026-09-03 14:58](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/submissions/2130016479) |
+| 1920 | [Build Array from Permutation](1920-build-array-from-permutation.py) | [2026-12-20 12:04](https://leetcode.com/problems/build-array-from-permutation/submissions/2221341753/) |
 | 1929 | [Concatenation of Array](1929-concatenation-of-array.py) | [2026-12-20 12:03](https://leetcode.com/problems/concatenation-of-array/submissions/2221341143/) |
 | 2021 | [Brightest Position on Street](2021-brightest-position-on-street.py) | [2026-12-15 12:07](https://leetcode.com/problems/brightest-position-on-street/submissions/2217846720/) |
 | 2022 | [Convert 1D Array Into 2D Array](2022-convert-1d-array-into-2d-array.py) | [2026-12-09 17:09](https://leetcode.com/problems/convert-1d-array-into-2d-array/submissions/2213498388/) |

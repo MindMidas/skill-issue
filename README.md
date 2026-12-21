@@ -189,6 +189,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 242 | [Valid Anagram](0242-valid-anagram.py) | [2026-08-11 15:36](https://leetcode.com/problems/valid-anagram/submissions/2103383476) |
 | 252 | [Meeting Rooms](0252-meeting-rooms.py) | [2026-12-09 16:56](https://leetcode.com/problems/meeting-rooms/submissions/2213495596/) |
 | 253 | [Meeting Rooms II](0253-meeting-rooms-ii.py) | [2026-10-26 20:41](https://leetcode.com/problems/meeting-rooms-ii/submissions/2182667532) |
+| 258 | [Add Digits](0258-add-digits.py) | [2026-12-21 12:02](https://leetcode.com/problems/add-digits/submissions/2222027949/) |
 | 261 | [Graph Valid Tree](0261-graph-valid-tree.py) | [2026-12-10 11:24](https://leetcode.com/problems/graph-valid-tree/submissions/2214115416/) |
 | 268 | [Missing Number](0268-missing-number.py) | [2026-11-28 22:51](https://leetcode.com/problems/missing-number/submissions/2205546055/) |
 | 271 | [Encode and Decode Strings](0271-encode-and-decode-strings.py) | [2026-12-11 16:01](https://leetcode.com/problems/encode-and-decode-strings/submissions/2215019531/) |

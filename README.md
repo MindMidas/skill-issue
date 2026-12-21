@@ -413,6 +413,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 2938 | [Separate Black and White Balls](2938-separate-black-and-white-balls.py) | [2026-11-04 11:42](https://leetcode.com/problems/separate-black-and-white-balls/submissions/2189496583/) |
 | 3034 | [Number of Subarrays That Match a Pattern I](3034-number-of-subarrays-that-match-a-pattern-i.py) | [2026-12-15 10:17](https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i/submissions/2217757454/) |
 | 3208 | [Alternating Groups II](3208-alternating-groups-ii.py) | [2026-12-14 12:33](https://leetcode.com/problems/alternating-groups-ii/submissions/2217091766/) |
+| 3360 | [Stone Removal Game](3360-stone-removal-game.py) | [2026-12-21 11:54](https://leetcode.com/problems/stone-removal-game/submissions/2222021723/) |
 | 3413 | [Maximum Coins From K Consecutive Bags](3413-maximum-coins-from-k-consecutive-bags.py) | [2026-11-03 10:58](https://leetcode.com/problems/maximum-coins-from-k-consecutive-bags/submissions/2188726520/) |
 | 3820 | [Pythagorean Distance Nodes in a Tree](3820-pythagorean-distance-nodes-in-a-tree.py) | [2026-11-02 14:00](https://leetcode.com/problems/pythagorean-distance-nodes-in-a-tree/submissions/2188049749/) |
 | 3927 | [Minimize Array Sum Using Divisible Replacements](3927-minimize-array-sum-using-divisible-replacements.py) | [2026-12-21 11:54](https://leetcode.com/problems/minimize-array-sum-using-divisible-replacements/submissions/2222021573/) |

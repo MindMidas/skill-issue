@@ -247,6 +247,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 494 | [Target Sum](0494-target-sum.py) | [2026-09-07 13:05](https://leetcode.com/problems/target-sum/submissions/2134179839) |
 | 496 | [Next Greater Element I](0496-next-greater-element-i.py) | [2026-12-21 14:04](https://leetcode.com/problems/next-greater-element-i/submissions/2222110094/) |
 | 503 | [Next Greater Element II](0503-next-greater-element-ii.py) | [2026-11-21 17:20](https://leetcode.com/problems/next-greater-element-ii/submissions/2200846588/) |
+| 508 | [Most Frequent Subtree Sum](0508-most-frequent-subtree-sum.py) | [2026-12-21 14:35](https://leetcode.com/problems/most-frequent-subtree-sum/submissions/2222122410/) |
 | 516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence.py) | [2026-10-29 11:25](https://leetcode.com/problems/longest-palindromic-subsequence/submissions/2184825452) |
 | 518 | [Coin Change II](0518-coin-change-ii.py) | [2026-11-22 15:50](https://leetcode.com/problems/coin-change-ii/submissions/2201519029/) |
 | 523 | [Continuous Subarray Sum](0523-continuous-subarray-sum.py) | [2026-11-23 16:05](https://leetcode.com/problems/continuous-subarray-sum/submissions/2202195978/) |

@@ -392,6 +392,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 2237 | [Count Positions on Street With Required Brightness](2237-count-positions-on-street-with-required-brightness.py) | [2026-12-14 16:00](https://leetcode.com/problems/count-positions-on-street-with-required-brightness/submissions/2217193217/) |
 | 2241 | [Design an ATM Machine](2241-design-an-atm-machine.py) | [2026-11-10 18:27](https://leetcode.com/problems/design-an-atm-machine/submissions/2193502018/) |
 | 2243 | [Calculate Digit Sum of a String](2243-calculate-digit-sum-of-a-string.py) | [2026-12-14 11:19](https://leetcode.com/problems/calculate-digit-sum-of-a-string/submissions/2217029697/) |
+| 2256 | [Minimum Average Difference](2256-minimum-average-difference.py) | [2026-12-21 12:25](https://leetcode.com/problems/minimum-average-difference/submissions/2222045825/) |
 | 2296 | [Design a Text Editor](2296-design-a-text-editor.py) | [2026-11-14 13:45](https://leetcode.com/problems/design-a-text-editor/submissions/2196137062/) |
 | 2303 | [Calculate Amount Paid in Taxes](2303-calculate-amount-paid-in-taxes.py) | [2026-11-09 19:41](https://leetcode.com/problems/calculate-amount-paid-in-taxes/submissions/2192818868/) |
 | 2349 | [Design a Number Container System](2349-design-a-number-container-system.py) | [2026-11-12 11:41](https://leetcode.com/problems/design-a-number-container-system/submissions/2194762792/) |

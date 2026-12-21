@@ -78,6 +78,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 74 | [Search a 2D Matrix](0074-search-a-2d-matrix.py) | [2026-08-26 14:39](https://leetcode.com/problems/search-a-2d-matrix/submissions/2121191504) |
 | 75 | [Sort Colors](0075-sort-colors.py) | [2026-12-05 19:23](https://leetcode.com/problems/sort-colors/submissions/2210381725/) |
 | 76 | [Minimum Window Substring](0076-minimum-window-substring.py) | [2026-08-24 19:39](https://leetcode.com/problems/minimum-window-substring/submissions/2119013012) |
+| 77 | [Combinations](0077-combinations.py) | [2026-12-21 18:16](https://leetcode.com/problems/combinations/submissions/2222174018/) |
 | 78 | [Subsets](0078-subsets.py) | [2026-08-31 12:53](https://leetcode.com/problems/subsets/submissions/2126363615) |
 | 79 | [Word Search](0079-word-search.py) | [2026-08-31 16:05](https://leetcode.com/problems/word-search/submissions/2126566263) |
 | 80 | [Remove Duplicates from Sorted Array II](0080-remove-duplicates-from-sorted-array-ii.py) | [2026-12-06 10:54](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/submissions/2210882440/) |

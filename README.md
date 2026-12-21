@@ -349,6 +349,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1306 | [Jump Game III](1306-jump-game-iii.py) | [2026-11-28 15:59](https://leetcode.com/problems/jump-game-iii/submissions/2205387089/) |
 | 1348 | [Tweet Counts Per Frequency](1348-tweet-counts-per-frequency.py) | [2026-11-11 17:25](https://leetcode.com/problems/tweet-counts-per-frequency/submissions/2194201394/) |
 | 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders.py) | [2026-11-12 14:25](https://leetcode.com/problems/apply-discount-every-n-orders/submissions/2194873843/) |
+| 1373 | [Maximum Sum BST in Binary Tree](1373-maximum-sum-bst-in-binary-tree.py) | [2026-12-21 12:48](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/submissions/2222064041/) |
 | 1381 | [Design a Stack With Increment Operation](1381-design-a-stack-with-increment-operation.py) | [2026-11-12 12:56](https://leetcode.com/problems/design-a-stack-with-increment-operation/submissions/2194820621/) |
 | 1396 | [Design Underground System](1396-design-underground-system.py) | [2026-11-11 11:23](https://leetcode.com/problems/design-underground-system/submissions/2194016776/) |
 | 1405 | [Longest Happy String](1405-longest-happy-string.py) | [2026-11-28 16:35](https://leetcode.com/problems/longest-happy-string/submissions/2205396324/) |

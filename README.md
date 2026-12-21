@@ -2,7 +2,7 @@
 
 Turning skill issues into accepted submissions.
 
-My LeetCode and HackerRank solutions in Python, with short notes on the approach and complexity.
+My LeetCode and HackerRank solutions in Python and SQL, with short notes on the approach and complexity.
 
 ## LeetCode
 
@@ -371,6 +371,7 @@ My LeetCode and HackerRank solutions in Python, with short notes on the approach
 | 1656 | [Design an Ordered Stream](1656-design-an-ordered-stream.py) | [2026-11-13 12:03](https://leetcode.com/problems/design-an-ordered-stream/submissions/2195439554/) |
 | 1658 | [Minimum Operations to Reduce X to Zero](1658-minimum-operations-to-reduce-x-to-zero.py) | [2026-11-08 17:11](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/submissions/2192149593/) |
 | 1670 | [Design Front Middle Back Queue](1670-design-front-middle-back-queue.py) | [2026-11-14 12:12](https://leetcode.com/problems/design-front-middle-back-queue/submissions/2196077723/) |
+| 1757 | [Recyclable and Low Fat Products](1757-recyclable-and-low-fat-products.sql) | [2026-12-21 14:21](https://leetcode.com/problems/recyclable-and-low-fat-products/submissions/2222116864/) |
 | 1768 | [Merge Strings Alternately](1768-merge-strings-alternately.py) | [2026-12-09 20:34](https://leetcode.com/problems/merge-strings-alternately/submissions/2213539591/) |
 | 1797 | [Design Authentication Manager](1797-design-authentication-manager.py) | [2026-11-11 12:34](https://leetcode.com/problems/design-authentication-manager/submissions/2194071188/) |
 | 1807 | [Evaluate the Bracket Pairs of a String](1807-evaluate-the-bracket-pairs-of-a-string.py) | [2026-11-15 13:20](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/submissions/2196826154/) |

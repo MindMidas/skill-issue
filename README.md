@@ -245,6 +245,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 462 | [Minimum Moves to Equal Array Elements II](0462-minimum-moves-to-equal-array-elements-ii.py) | [2026-11-08 16:39](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/submissions/2192141806/) |
 | 473 | [Matchsticks to Square](0473-matchsticks-to-square.py) | [2026-11-25 12:57](https://leetcode.com/problems/matchsticks-to-square/submissions/2203416598/) |
 | 480 | [Sliding Window Median](0480-sliding-window-median.py) | [2026-12-01 12:14](https://leetcode.com/problems/sliding-window-median/submissions/2207361796/) |
+| 485 | [Max Consecutive Ones](0485-max-consecutive-ones.py) | [2026-12-22 14:13](https://leetcode.com/problems/max-consecutive-ones/submissions/2222858228/) |
 | 494 | [Target Sum](0494-target-sum.py) | [2026-09-07 13:05](https://leetcode.com/problems/target-sum/submissions/2134179839) |
 | 496 | [Next Greater Element I](0496-next-greater-element-i.py) | [2026-12-21 14:04](https://leetcode.com/problems/next-greater-element-i/submissions/2222110094/) |
 | 503 | [Next Greater Element II](0503-next-greater-element-ii.py) | [2026-11-21 17:20](https://leetcode.com/problems/next-greater-element-ii/submissions/2200846588/) |

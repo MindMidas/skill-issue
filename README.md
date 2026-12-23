@@ -200,6 +200,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 287 | [Find the Duplicate Number](0287-find-the-duplicate-number.py) | [2026-08-28 17:19](https://leetcode.com/problems/find-the-duplicate-number/submissions/2123302074) |
 | 295 | [Find Median from Data Stream](0295-find-median-from-data-stream.py) | [2026-09-01 19:59](https://leetcode.com/problems/find-median-from-data-stream/submissions/2127807191) |
 | 297 | [Serialize and Deserialize Binary Tree](0297-serialize-and-deserialize-binary-tree.py) | [2026-08-30 14:38](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/submissions/2125391039) |
+| 300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence.py) | [2026-12-23 13:04](https://leetcode.com/problems/longest-increasing-subsequence/submissions/2223513753/) |
 | 303 | [Range Sum Query - Immutable](0303-range-sum-query-immutable.py) | [2026-11-04 12:53](https://leetcode.com/problems/range-sum-query-immutable/submissions/2189557354/) |
 | 305 | [Number of Islands II](0305-number-of-islands-ii.py) | [2026-12-18 12:10](https://leetcode.com/problems/number-of-islands-ii/submissions/2219986597/) |
 | 312 | [Burst Balloons](0312-burst-balloons.py) | [2026-11-30 12:45](https://leetcode.com/problems/burst-balloons/submissions/2206653594/) |

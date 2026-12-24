@@ -309,6 +309,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 846 | [Hand of Straights](0846-hand-of-straights.py) | [2026-09-03 14:29](https://leetcode.com/problems/hand-of-straights/submissions/2129988458) |
 | 852 | [Peak Index in a Mountain Array](0852-peak-index-in-a-mountain-array.py) | [2026-12-10 10:44](https://leetcode.com/problems/peak-index-in-a-mountain-array/submissions/2214083342/) |
 | 853 | [Car Fleet](0853-car-fleet.py) | [2026-08-23 15:42](https://leetcode.com/problems/car-fleet/submissions/2117776202) |
+| 860 | [Lemonade Change](0860-lemonade-change.py) | [2026-12-24 12:36](https://leetcode.com/problems/lemonade-change/submissions/2224155031/) |
 | 863 | [All Nodes Distance K in Binary Tree](0863-all-nodes-distance-k-in-binary-tree.py) | [2026-11-06 14:01](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/submissions/2190916716/) |
 | 875 | [Koko Eating Bananas](0875-koko-eating-bananas.py) | [2026-08-26 15:00](https://leetcode.com/problems/koko-eating-bananas/submissions/2121211935) |
 | 876 | [Middle of the Linked List](0876-middle-of-the-linked-list.py) | [2026-11-01 12:55](https://leetcode.com/problems/middle-of-the-linked-list/submissions/2187203864/) |

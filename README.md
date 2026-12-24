@@ -157,6 +157,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 169 | [Majority Element](0169-majority-element.py) | [2026-11-08 17:32](https://leetcode.com/problems/majority-element/submissions/2192154601/) |
 | 173 | [Binary Search Tree Iterator](0173-binary-search-tree-iterator.py) | [2026-11-27 16:26](https://leetcode.com/problems/binary-search-tree-iterator/submissions/2204803936/) |
 | 179 | [Largest Number](0179-largest-number.py) | [2026-12-02 13:25](https://leetcode.com/problems/largest-number/submissions/2208148092/) |
+| 184 | [Department Highest Salary](0184-department-highest-salary.sql) | [2026-12-24 12:23](https://leetcode.com/problems/department-highest-salary/submissions/2224146797/) |
 | 187 | [Repeated DNA Sequences](0187-repeated-dna-sequences.py) | [2026-11-25 11:44](https://leetcode.com/problems/repeated-dna-sequences/submissions/2203362448/) |
 | 189 | [Rotate Array](0189-rotate-array.py) | [2026-10-26 14:22](https://leetcode.com/problems/rotate-array/submissions/2182514280) |
 | 190 | [Reverse Bits](0190-reverse-bits.py) | [2026-12-12 15:09](https://leetcode.com/problems/reverse-bits/submissions/2215670801/) |

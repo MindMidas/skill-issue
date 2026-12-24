@@ -369,6 +369,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 1476 | [Subrectangle Queries](1476-subrectangle-queries.py) | [2026-11-13 12:51](https://leetcode.com/problems/subrectangle-queries/submissions/2195473719/) |
 | 1482 | [Minimum Number of Days to Make m Bouquets](1482-minimum-number-of-days-to-make-m-bouquets.py) | [2026-11-26 12:37](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/submissions/2204081483/) |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](1493-longest-subarray-of-1s-after-deleting-one-element.py) | [2026-11-25 14:07](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/submissions/2203459069/) |
+| 1512 | [Number of Good Pairs](1512-number-of-good-pairs.py) | [2026-12-24 12:44](https://leetcode.com/problems/number-of-good-pairs/submissions/2224160388/) |
 | 1514 | [Path with Maximum Probability](1514-path-with-maximum-probability.py) | [2026-11-26 10:33](https://leetcode.com/problems/path-with-maximum-probability/submissions/2203992219/) |
 | 1518 | [Water Bottles](1518-water-bottles.py) | [2026-12-23 11:10](https://leetcode.com/problems/water-bottles/submissions/2223429373/) |
 | 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number.py) | [2026-11-05 15:27](https://leetcode.com/problems/kth-missing-positive-number/submissions/2190345018/) |

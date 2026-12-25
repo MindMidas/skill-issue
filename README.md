@@ -206,6 +206,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 305 | [Number of Islands II](0305-number-of-islands-ii.py) | [2026-12-18 12:10](https://leetcode.com/problems/number-of-islands-ii/submissions/2219986597/) |
 | 312 | [Burst Balloons](0312-burst-balloons.py) | [2026-11-30 12:45](https://leetcode.com/problems/burst-balloons/submissions/2206653594/) |
 | 316 | [Remove Duplicate Letters](0316-remove-duplicate-letters.py) | [2026-11-04 12:25](https://leetcode.com/problems/remove-duplicate-letters/submissions/2189533362/) |
+| 319 | [Bulb Switcher](0319-bulb-switcher.py) | [2026-12-25 13:00](https://leetcode.com/problems/bulb-switcher/submissions/2224739157/) |
 | 322 | [Coin Change](0322-coin-change.py) | [2026-11-07 18:44](https://leetcode.com/problems/coin-change/submissions/2191614005/) |
 | 323 | [Number of Connected Components in an Undirected Graph](0323-number-of-connected-components-in-an-undirected-graph.py) | [2026-12-10 11:39](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/submissions/2214127959/) |
 | 324 | [Wiggle Sort II](0324-wiggle-sort-ii.py) | [2026-11-02 10:52](https://leetcode.com/problems/wiggle-sort-ii/submissions/2187883729/) |

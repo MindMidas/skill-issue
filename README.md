@@ -367,6 +367,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 1431 | [Kids With the Greatest Number of Candies](1431-kids-with-the-greatest-number-of-candies.py) | [2026-12-09 21:26](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/submissions/2213553857/) |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.py) | [2026-11-25 10:50](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/submissions/2203325800/) |
 | 1448 | [Count Good Nodes in Binary Tree](1448-count-good-nodes-in-binary-tree.py) | [2026-08-29 15:13](https://leetcode.com/problems/count-good-nodes-in-binary-tree/submissions/2124283950) |
+| 1470 | [Shuffle the Array](1470-shuffle-the-array.py) | [2026-12-25 13:28](https://leetcode.com/problems/shuffle-the-array/submissions/2224756655/) |
 | 1472 | [Design Browser History](1472-design-browser-history.py) | [2026-11-12 12:17](https://leetcode.com/problems/design-browser-history/submissions/2194790896/) |
 | 1476 | [Subrectangle Queries](1476-subrectangle-queries.py) | [2026-11-13 12:51](https://leetcode.com/problems/subrectangle-queries/submissions/2195473719/) |
 | 1482 | [Minimum Number of Days to Make m Bouquets](1482-minimum-number-of-days-to-make-m-bouquets.py) | [2026-11-26 12:37](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/submissions/2204081483/) |

@@ -231,6 +231,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 402 | [Remove K Digits](0402-remove-k-digits.py) | [2026-11-03 17:39](https://leetcode.com/problems/remove-k-digits/submissions/2188962482/) |
 | 406 | [Queue Reconstruction by Height](0406-queue-reconstruction-by-height.py) | [2026-11-24 16:55](https://leetcode.com/problems/queue-reconstruction-by-height/submissions/2202868461/) |
 | 412 | [Fizz Buzz](0412-fizz-buzz.py) | [2026-09-20 16:32](https://leetcode.com/problems/fizz-buzz/submissions/2148076765) |
+| 415 | [Add Strings](0415-add-strings.py) | [2026-12-25 12:40](https://leetcode.com/problems/add-strings/submissions/2224726501/) |
 | 416 | [Partition Equal Subset Sum](0416-partition-equal-subset-sum.py) | [2026-11-18 13:22](https://leetcode.com/problems/partition-equal-subset-sum/submissions/2198895472/) |
 | 417 | [Pacific Atlantic Water Flow](0417-pacific-atlantic-water-flow.py) | [2026-09-04 13:49](https://leetcode.com/problems/pacific-atlantic-water-flow/submissions/2130997355) |
 | 424 | [Longest Repeating Character Replacement](0424-longest-repeating-character-replacement.py) | [2026-08-24 14:22](https://leetcode.com/problems/longest-repeating-character-replacement/submissions/2118840071) |

@@ -273,6 +273,7 @@ My LeetCode and HackerRank solutions in Python and SQL, with short notes on the 
 | 609 | [Find Duplicate File in System](0609-find-duplicate-file-in-system.py) | [2026-11-11 12:05](https://leetcode.com/problems/find-duplicate-file-in-system/submissions/2194049430/) |
 | 617 | [Merge Two Binary Trees](0617-merge-two-binary-trees.py) | [2026-12-09 16:38](https://leetcode.com/problems/merge-two-binary-trees/submissions/2213491477/) |
 | 621 | [Task Scheduler](0621-task-scheduler.py) | [2026-09-01 15:04](https://leetcode.com/problems/task-scheduler/submissions/2127673871) |
+| 632 | [Smallest Range Covering Elements from K Lists](0632-smallest-range-covering-elements-from-k-lists.py) | [2026-12-26 12:22](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/submissions/2225349913/) |
 | 636 | [Exclusive Time of Functions](0636-exclusive-time-of-functions.py) | [2026-09-21 18:53](https://leetcode.com/problems/exclusive-time-of-functions/submissions/2149147574) |
 | 637 | [Average of Levels in Binary Tree](0637-average-of-levels-in-binary-tree.py) | [2026-12-09 16:44](https://leetcode.com/problems/average-of-levels-in-binary-tree/submissions/2213492923/) |
 | 642 | [Design Search Autocomplete System](0642-design-search-autocomplete-system.py) | [2026-11-07 12:20](https://leetcode.com/problems/design-search-autocomplete-system/submissions/2191469378) |
